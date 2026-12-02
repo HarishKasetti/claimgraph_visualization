@@ -1,0 +1,16 @@
+Metadata-Version: 2.4
+Name: claimgraph-backend
+Version: 0.1.0
+Requires-Python: >=3.11
+Requires-Dist: fastapi
+Requires-Dist: uvicorn
+Requires-Dist: pydantic-settings
+Requires-Dist: motor
+Requires-Dist: pymongo
+Requires-Dist: redis
+Requires-Dist: celery
+Requires-Dist: qdrant-client
+Requires-Dist: httpx
+Requires-Dist: pytest
+Requires-Dist: pytest-asyncio
+Requires-Dist: ruff

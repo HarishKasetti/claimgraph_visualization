@@ -1,0 +1,22 @@
+from pathlib import Path
+
+from pydantic_settings import BaseSettings, SettingsConfigDict
+
+
+class Settings(BaseSettings):
+    model_config = SettingsConfigDict(
+        env_file=Path(__file__).resolve().parents[2] / ".env",
+        env_file_encoding="utf-8",
+        extra="ignore",
+    )
+    mongo_url: str
+    redis_url: str
+    qdrant_url: str
+    grobid_url: str
+    celery_broker_url: str
+    celery_result_backend: str
+    jwt_secret: str
+    openalex_api_key: str = ""
+    semantic_scholar_api_key: str = ""
+    llm_base_url: str
+    llm_model: str
