@@ -1,14 +1,28 @@
 import asyncio
 from collections.abc import Awaitable, Callable
+from contextlib import asynccontextmanager
 
 import httpx
 from fastapi import FastAPI
 from motor.motor_asyncio import AsyncIOMotorClient
 from redis.asyncio import Redis
 
+from app.auth import router as auth_router
 from app.config import Settings
+from app.db.mongo import close_mongo, initialize_mongo
 
-app = FastAPI()
+
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    await initialize_mongo(app)
+    try:
+        yield
+    finally:
+        close_mongo(app)
+
+
+app = FastAPI(lifespan=lifespan)
+app.include_router(auth_router)
 
 
 async def check_mongo(url: str) -> None:

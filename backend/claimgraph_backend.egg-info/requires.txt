@@ -10,3 +10,6 @@ httpx
 pytest
 pytest-asyncio
 ruff
+bcrypt
+PyJWT
+email-validator

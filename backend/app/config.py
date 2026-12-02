@@ -16,6 +16,9 @@ class Settings(BaseSettings):
     celery_broker_url: str
     celery_result_backend: str
     jwt_secret: str
+    mongo_database: str = "claimgraph"
+    jwt_algorithm: str = "HS256"
+    jwt_expire_minutes: int = 60
     openalex_api_key: str = ""
     semantic_scholar_api_key: str = ""
     llm_base_url: str

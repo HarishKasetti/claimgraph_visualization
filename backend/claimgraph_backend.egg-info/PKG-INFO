@@ -14,3 +14,6 @@ Requires-Dist: httpx
 Requires-Dist: pytest
 Requires-Dist: pytest-asyncio
 Requires-Dist: ruff
+Requires-Dist: bcrypt
+Requires-Dist: PyJWT
+Requires-Dist: email-validator
