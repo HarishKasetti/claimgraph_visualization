@@ -23,3 +23,9 @@ class Settings(BaseSettings):
     semantic_scholar_api_key: str = ""
     llm_base_url: str
     llm_model: str
+    semantic_scholar_url: str = "https://api.semanticscholar.org/graph/v1/paper/search"
+    openalex_url: str = "https://api.openalex.org/works"
+    arxiv_url: str = "https://export.arxiv.org/api/query"
+    crossref_url: str = "https://api.crossref.org/works"
+    fetch_timeout_seconds: float = 20
+    semantic_scholar_interval_seconds: float = 1
