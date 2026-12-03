@@ -29,3 +29,6 @@ class Settings(BaseSettings):
     crossref_url: str = "https://api.crossref.org/works"
     fetch_timeout_seconds: float = 20
     semantic_scholar_interval_seconds: float = 1
+    embedding_model: str = "allenai/specter2_base"
+    embedding_adapter: str = "allenai/specter2"
+    embedding_batch_size: int = 8

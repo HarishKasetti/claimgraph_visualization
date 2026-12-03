@@ -8,8 +8,9 @@ version = "0.1.0"
 requires-python = ">=3.11"
 dependencies = [
     "fastapi", "uvicorn", "pydantic-settings", "motor", "pymongo",
-    "redis", "celery", "qdrant-client", "httpx", "pytest", "pytest-asyncio", "ruff",
+    "redis", "celery", "qdrant-client>=1.12,<1.14", "httpx", "pytest", "pytest-asyncio", "ruff",
     "bcrypt", "PyJWT", "email-validator",
+    "pdfplumber", "torch", "adapters",
 ]
 
 [tool.setuptools.packages.find]

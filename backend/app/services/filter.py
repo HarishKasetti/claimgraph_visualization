@@ -28,4 +28,7 @@ def deduplicate(papers: list[dict]) -> list[dict]:
             if not match.get("doi") and doi:
                 match["doi"] = paper["doi"]
             match["full_text_available"] = match["full_text_available"] or paper["full_text_available"]
+            for field in ("abstract", "pdf_url"):
+                if not match.get(field) and paper.get(field):
+                    match[field] = paper[field]
     return unique
