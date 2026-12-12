@@ -1,0 +1,9 @@
+{
+  "split": "tuning",
+  "split_sha256": "4334911a34c6a437f32b56f9bfb110dfd8ed40901bceccf2b751c3b93b13f7cf",
+  "records_sha256": "72e530379047edd3f37748cef34dc40b92953a42ec9a9a377c929ea453a2c01c",
+  "retrieval_sha256": "ab128767746c48de9c5e8bc2e0087d41872eb38a3552746730c29da34e20f333",
+  "claims": 121,
+  "documents": 296,
+  "selection": "full-corpus retrieval then existing relevance gate; no gold injected"
+}

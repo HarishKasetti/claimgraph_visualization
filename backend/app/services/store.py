@@ -13,10 +13,10 @@ def paper_source_id(user_id, topic_id, paper):
     return stable_id(user_id, topic_id, paper.get("doi") or paper.get("url") or paper["title"].casefold())
 
 
-async def store_paper(db, qdrant, user_id, topic_id, paper, chunks, vectors):
+async def store_paper(db, qdrant, user_id, topic_id, paper, chunks, vectors, *, source_id=None):
     if len(chunks) != len(vectors):
         raise ValueError("Each chunk must have one embedding")
-    source_id = paper_source_id(user_id, topic_id, paper)
+    source_id = source_id or paper_source_id(user_id, topic_id, paper)
     now = datetime.now(UTC)
     await db.sources.update_one({"_id": source_id, "user_id": user_id}, {"$set": {**paper, "user_id": user_id, "topic_id": topic_id}, "$setOnInsert": {"created_at": now}}, upsert=True)
     points = []

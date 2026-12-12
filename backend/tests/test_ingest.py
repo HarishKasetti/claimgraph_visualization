@@ -26,7 +26,7 @@ class Collection:
 
     async def update_one(self, query, update, upsert=False):
         key = query["_id"]
-        self.items.setdefault(key, {"_id": key, **update.get("$setOnInsert", {})}).update(update["$set"])
+        self.items.setdefault(key, {"_id": key, **update.get("$setOnInsert", {})}).update(update.get("$set", {}))
 
     async def find_one(self, query):
         return next((item for item in self.items.values() if all(item.get(k) == v for k, v in query.items())), None)

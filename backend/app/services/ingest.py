@@ -13,9 +13,9 @@ from app.services.store import (
 )
 
 
-async def ingest_topic(query, maximum, user_id, db, qdrant, embedder, settings):
-    topic_id = stable_id(user_id, " ".join(query.casefold().split()))
-    await db.topics.update_one({"_id": topic_id, "user_id": user_id}, {"$set": {"user_id": user_id, "query": query}, "$setOnInsert": {"created_at": datetime.now(UTC)}}, upsert=True)
+async def ingest_topic(query, maximum, user_id, db, qdrant, embedder, settings, topic_id=None):
+    topic_id = topic_id or stable_id(user_id, " ".join(query.casefold().split()))
+    await db.topics.update_one({"_id": topic_id, "user_id": user_id}, {"$setOnInsert": {"user_id": user_id, "query": query, "created_at": datetime.now(UTC)}}, upsert=True)
     papers = await fetch_papers(query, maximum, settings=settings)
     counts = {"papers": 0, "full_text": 0, "abstract_only": 0, "chunks": 0, "skipped": 0}
     async with httpx.AsyncClient(timeout=settings.fetch_timeout_seconds, follow_redirects=True) as client:

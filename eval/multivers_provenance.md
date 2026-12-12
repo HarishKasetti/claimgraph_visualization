@@ -1,0 +1,9 @@
+# MultiVerS comparison: provenance and boundaries
+
+The upstream [repository](https://github.com/dwadden/multivers) provides code under the [MIT licence](https://github.com/dwadden/multivers/blob/main/LICENSE). The README offers checkpoints for download but does not state separate checkpoint-weight licence terms; do not assume the code licence settles all model-weight and training-data rights.
+
+According to the upstream [checkpoint documentation](https://github.com/dwadden/multivers#model-checkpoints), `fever_sci` is trained on FEVER and weakly supervised scientific datasets (PubMedQA and Evidence Inference). The `scifact` checkpoint is fine-tuned on SciFact; therefore it may have seen the project's SciFact tuning claims and its tuning score must not be described as an independent head-to-head comparison. The `healthver` and `covidfact` checkpoints were trained on their corresponding datasets and must not be used for target-independent generalisation claims.
+
+The project tuning inputs were generated from full-corpus retrieval followed by the existing gate, without inserting gold papers. MultiVerS paper-level probabilities must be retained for the same claim-paper candidates; its standard prediction output omits probabilities, although its model decode returns them. Compare with the project's DeBERTa under identical candidate and gate conditions, explicitly identify input truncation, and use paired claim-level bootstrap confidence intervals. Treat upstream training data and model checkpoint provenance as separate from the repository code licence.
+
+This document does not claim that inference has run or that scores are available. No HealthVer or CovidFact test execution, final freeze, or leaderboard submission is authorized before user review. SciFact dev has previously been inspected.

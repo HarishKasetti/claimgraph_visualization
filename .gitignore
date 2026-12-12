@@ -5,5 +5,13 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 .venv/
+uploads/
 node_modules/
 dist/
+eval/data/
+eval/cache/
+eval/models/
+eval/vendor/
+eval/colab_scifact_input.zip
+eval/colab_scifact_dev_input.zip
+eval/scifact-data.tar.gz

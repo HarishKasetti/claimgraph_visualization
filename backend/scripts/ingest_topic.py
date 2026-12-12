@@ -8,6 +8,7 @@ from qdrant_client import QdrantClient
 from app.config import Settings
 from app.services.embed import SpecterEmbedder
 from app.services.ingest import ingest_topic
+from app.services.store import stable_id
 
 
 async def run(args):
@@ -29,6 +30,7 @@ async def run(args):
             args.user_id = str(users[0]["_id"])
         embedder = SpecterEmbedder(settings)
         counts = await ingest_topic(args.query, args.maximum, args.user_id, db, qdrant, embedder, settings)
+        print(f"Topic ID: {stable_id(args.user_id, ' '.join(args.query.casefold().split()))}")
         print(f"Papers: {counts['papers']}; full text: {counts['full_text']}; abstract only: {counts['abstract_only']}; chunks stored: {counts['chunks']}; skipped: {counts['skipped']}")
     finally:
         mongo.close()

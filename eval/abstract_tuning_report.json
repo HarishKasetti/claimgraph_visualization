@@ -1,0 +1,652 @@
+{
+  "split": "tuning",
+  "comparison": "window vs truncated full abstract, same fine-tuned model",
+  "threshold": 0.9,
+  "warning": "Exploratory; threshold was selected on tuning data.",
+  "policies": {
+    "1": {
+      "macro_f1": {
+        "baseline": 0.4790571103921952,
+        "candidate": 0.17479674796747968,
+        "baseline_ci": [
+          0.3870860136120285,
+          0.5653208217359161
+        ],
+        "candidate_ci": [
+          0.14285714285714285,
+          0.2057142857142857
+        ],
+        "difference_ci": [
+          -0.3931728327516627,
+          -0.20723454467941121
+        ],
+        "undefined_resamples": 0
+      },
+      "coverage": {
+        "baseline": 0.4628099173553719,
+        "candidate": 0.01652892561983471,
+        "baseline_ci": [
+          0.38016528925619836,
+          0.5537190082644629
+        ],
+        "candidate_ci": [
+          0.0,
+          0.04132231404958678
+        ],
+        "difference_ci": [
+          -0.5371900826446281,
+          -0.36363636363636365
+        ],
+        "undefined_resamples": 0
+      },
+      "mixed_rate": {
+        "baseline": 0.256198347107438,
+        "candidate": 0.0,
+        "baseline_ci": [
+          0.18181818181818182,
+          0.33078512396694104
+        ],
+        "candidate_ci": [
+          0.0,
+          0.0
+        ],
+        "difference_ci": [
+          -0.33078512396694215,
+          -0.18181818181818182
+        ],
+        "undefined_resamples": 0
+      },
+      "insufficient_rate": {
+        "baseline": 0.2809917355371901,
+        "candidate": 0.9834710743801653,
+        "baseline_ci": [
+          0.19834710743801653,
+          0.36363636363636365
+        ],
+        "candidate_ci": [
+          0.9586776859504132,
+          1.0
+        ],
+        "difference_ci": [
+          0.6198347107438016,
+          0.7851239669421488
+        ],
+        "undefined_resamples": 0
+      },
+      "precision_support": {
+        "baseline": 0.6206896551724138,
+        "candidate": 0.0,
+        "baseline_ci": [
+          0.43331081081081085,
+          0.7931034482758621
+        ],
+        "candidate_ci": [
+          0.0,
+          0.0
+        ],
+        "difference_ci": [
+          -0.7741935483870968,
+          -0.4237762237762239
+        ],
+        "undefined_resamples": 735
+      },
+      "precision_contradict": {
+        "baseline": 0.48148148148148145,
+        "candidate": 0.0,
+        "baseline_ci": [
+          0.3,
+          0.6764943074003794
+        ],
+        "candidate_ci": [
+          0.0,
+          0.0
+        ],
+        "difference_ci": [
+          -0.6666666666666666,
+          -0.2968518518518522
+        ],
+        "undefined_resamples": 753
+      },
+      "precision_not_enough_info": {
+        "baseline": 0.5882352941176471,
+        "candidate": 0.36134453781512604,
+        "baseline_ci": [
+          0.4230769230769231,
+          0.75
+        ],
+        "candidate_ci": [
+          0.275,
+          0.4491737288135592
+        ],
+        "difference_ci": [
+          -0.3697682177628701,
+          -0.09149509803921568
+        ],
+        "undefined_resamples": 0
+      },
+      "confusion_SUPPORT_SUPPORT": {
+        "baseline": 18,
+        "candidate": 0,
+        "baseline_ci": [
+          11.0,
+          26.0
+        ],
+        "candidate_ci": [
+          0.0,
+          0.0
+        ],
+        "difference_ci": [
+          -26.0,
+          -11.0
+        ],
+        "undefined_resamples": 0
+      },
+      "confusion_SUPPORT_CONTRADICT": {
+        "baseline": 5,
+        "candidate": 0,
+        "baseline_ci": [
+          1.0,
+          10.0
+        ],
+        "candidate_ci": [
+          0.0,
+          0.0
+        ],
+        "difference_ci": [
+          -10.0,
+          -1.0
+        ],
+        "undefined_resamples": 0
+      },
+      "confusion_SUPPORT_NOT_ENOUGH_INFO": {
+        "baseline": 11,
+        "candidate": 50,
+        "baseline_ci": [
+          5.0,
+          18.0
+        ],
+        "candidate_ci": [
+          40.0,
+          61.0
+        ],
+        "difference_ci": [
+          29.0,
+          50.0
+        ],
+        "undefined_resamples": 0
+      },
+      "confusion_SUPPORT_MIXED": {
+        "baseline": 16,
+        "candidate": 0,
+        "baseline_ci": [
+          9.0,
+          24.0
+        ],
+        "candidate_ci": [
+          0.0,
+          0.0
+        ],
+        "difference_ci": [
+          -24.0,
+          -9.0
+        ],
+        "undefined_resamples": 0
+      },
+      "confusion_CONTRADICT_SUPPORT": {
+        "baseline": 2,
+        "candidate": 0,
+        "baseline_ci": [
+          0.0,
+          5.0
+        ],
+        "candidate_ci": [
+          0.0,
+          0.0
+        ],
+        "difference_ci": [
+          -5.0,
+          0.0
+        ],
+        "undefined_resamples": 0
+      },
+      "confusion_CONTRADICT_CONTRADICT": {
+        "baseline": 13,
+        "candidate": 0,
+        "baseline_ci": [
+          7.0,
+          20.0
+        ],
+        "candidate_ci": [
+          0.0,
+          0.0
+        ],
+        "difference_ci": [
+          -20.0,
+          -7.0
+        ],
+        "undefined_resamples": 0
+      },
+      "confusion_CONTRADICT_NOT_ENOUGH_INFO": {
+        "baseline": 3,
+        "candidate": 26,
+        "baseline_ci": [
+          0.0,
+          7.0
+        ],
+        "candidate_ci": [
+          18.0,
+          35.0
+        ],
+        "difference_ci": [
+          15.0,
+          32.0
+        ],
+        "undefined_resamples": 0
+      },
+      "confusion_CONTRADICT_MIXED": {
+        "baseline": 8,
+        "candidate": 0,
+        "baseline_ci": [
+          3.0,
+          14.0
+        ],
+        "candidate_ci": [
+          0.0,
+          0.0
+        ],
+        "difference_ci": [
+          -14.0,
+          -3.0
+        ],
+        "undefined_resamples": 0
+      },
+      "confusion_NOT_ENOUGH_INFO_SUPPORT": {
+        "baseline": 9,
+        "candidate": 1,
+        "baseline_ci": [
+          4.0,
+          15.0
+        ],
+        "candidate_ci": [
+          0.0,
+          3.0
+        ],
+        "difference_ci": [
+          -14.0,
+          -3.0
+        ],
+        "undefined_resamples": 0
+      },
+      "confusion_NOT_ENOUGH_INFO_CONTRADICT": {
+        "baseline": 9,
+        "candidate": 1,
+        "baseline_ci": [
+          4.0,
+          15.0
+        ],
+        "candidate_ci": [
+          0.0,
+          3.0
+        ],
+        "difference_ci": [
+          -14.0,
+          -3.0
+        ],
+        "undefined_resamples": 0
+      },
+      "confusion_NOT_ENOUGH_INFO_NOT_ENOUGH_INFO": {
+        "baseline": 20,
+        "candidate": 43,
+        "baseline_ci": [
+          12.0,
+          28.0
+        ],
+        "candidate_ci": [
+          33.0,
+          54.0
+        ],
+        "difference_ci": [
+          15.0,
+          32.0
+        ],
+        "undefined_resamples": 0
+      },
+      "confusion_NOT_ENOUGH_INFO_MIXED": {
+        "baseline": 7,
+        "candidate": 0,
+        "baseline_ci": [
+          2.0,
+          12.0
+        ],
+        "candidate_ci": [
+          0.0,
+          0.0
+        ],
+        "difference_ci": [
+          -12.0,
+          -2.0
+        ],
+        "undefined_resamples": 0
+      }
+    },
+    "3": {
+      "macro_f1": {
+        "baseline": 0.41032429310155133,
+        "candidate": 0.17777777777777778,
+        "baseline_ci": [
+          0.3114393856462822,
+          0.5096618489438978
+        ],
+        "candidate_ci": [
+          0.14623655913978495,
+          0.20833333333333334
+        ],
+        "difference_ci": [
+          -0.3251210198732749,
+          -0.13567944804551518
+        ],
+        "undefined_resamples": 0
+      },
+      "coverage": {
+        "baseline": 0.14049586776859505,
+        "candidate": 0.008264462809917356,
+        "baseline_ci": [
+          0.08264462809917356,
+          0.2066115702479339
+        ],
+        "candidate_ci": [
+          0.0,
+          0.024793388429752067
+        ],
+        "difference_ci": [
+          -0.19834710743801653,
+          -0.0743801652892562
+        ],
+        "undefined_resamples": 0
+      },
+      "mixed_rate": {
+        "baseline": 0.2066115702479339,
+        "candidate": 0.0,
+        "baseline_ci": [
+          0.14049586776859505,
+          0.2809917355371901
+        ],
+        "candidate_ci": [
+          0.0,
+          0.0
+        ],
+        "difference_ci": [
+          -0.2809917355371901,
+          -0.14049586776859505
+        ],
+        "undefined_resamples": 0
+      },
+      "insufficient_rate": {
+        "baseline": 0.6528925619834711,
+        "candidate": 0.9917355371900827,
+        "baseline_ci": [
+          0.5619834710743802,
+          0.7355371900826446
+        ],
+        "candidate_ci": [
+          0.9752066115702479,
+          1.0
+        ],
+        "difference_ci": [
+          0.25619834710743805,
+          0.421694214876032
+        ],
+        "undefined_resamples": 0
+      },
+      "precision_support": {
+        "baseline": 0.9090909090909091,
+        "candidate": null,
+        "baseline_ci": [
+          0.7,
+          1.0
+        ],
+        "candidate_ci": null,
+        "difference_ci": null,
+        "undefined_resamples": 2000
+      },
+      "precision_contradict": {
+        "baseline": 0.8333333333333334,
+        "candidate": 0.0,
+        "baseline_ci": [
+          0.5,
+          1.0
+        ],
+        "candidate_ci": [
+          0.0,
+          0.0
+        ],
+        "difference_ci": [
+          -0.9090909090909091,
+          -0.4
+        ],
+        "undefined_resamples": 753
+      },
+      "precision_not_enough_info": {
+        "baseline": 0.4936708860759494,
+        "candidate": 0.36666666666666664,
+        "baseline_ci": [
+          0.38271604938271603,
+          0.6075949367088608
+        ],
+        "candidate_ci": [
+          0.2809917355371901,
+          0.4576447740112993
+        ],
+        "difference_ci": [
+          -0.19241100182361381,
+          -0.06721385937295028
+        ],
+        "undefined_resamples": 0
+      },
+      "confusion_SUPPORT_SUPPORT": {
+        "baseline": 10,
+        "candidate": 0,
+        "baseline_ci": [
+          5.0,
+          16.0
+        ],
+        "candidate_ci": [
+          0.0,
+          0.0
+        ],
+        "difference_ci": [
+          -16.0,
+          -5.0
+        ],
+        "undefined_resamples": 0
+      },
+      "confusion_SUPPORT_CONTRADICT": {
+        "baseline": 0,
+        "candidate": 0,
+        "baseline_ci": [
+          0.0,
+          0.0
+        ],
+        "candidate_ci": [
+          0.0,
+          0.0
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ],
+        "undefined_resamples": 0
+      },
+      "confusion_SUPPORT_NOT_ENOUGH_INFO": {
+        "baseline": 27,
+        "candidate": 50,
+        "baseline_ci": [
+          18.0,
+          36.0
+        ],
+        "candidate_ci": [
+          40.0,
+          61.0
+        ],
+        "difference_ci": [
+          15.0,
+          32.0
+        ],
+        "undefined_resamples": 0
+      },
+      "confusion_SUPPORT_MIXED": {
+        "baseline": 13,
+        "candidate": 0,
+        "baseline_ci": [
+          7.0,
+          20.0
+        ],
+        "candidate_ci": [
+          0.0,
+          0.0
+        ],
+        "difference_ci": [
+          -20.0,
+          -7.0
+        ],
+        "undefined_resamples": 0
+      },
+      "confusion_CONTRADICT_SUPPORT": {
+        "baseline": 1,
+        "candidate": 0,
+        "baseline_ci": [
+          0.0,
+          3.0249999999998636
+        ],
+        "candidate_ci": [
+          0.0,
+          0.0
+        ],
+        "difference_ci": [
+          -3.0249999999999986,
+          0.0
+        ],
+        "undefined_resamples": 0
+      },
+      "confusion_CONTRADICT_CONTRADICT": {
+        "baseline": 5,
+        "candidate": 0,
+        "baseline_ci": [
+          1.0,
+          10.0
+        ],
+        "candidate_ci": [
+          0.0,
+          0.0
+        ],
+        "difference_ci": [
+          -10.0,
+          -1.0
+        ],
+        "undefined_resamples": 0
+      },
+      "confusion_CONTRADICT_NOT_ENOUGH_INFO": {
+        "baseline": 13,
+        "candidate": 26,
+        "baseline_ci": [
+          7.0,
+          20.0
+        ],
+        "candidate_ci": [
+          18.0,
+          35.0
+        ],
+        "difference_ci": [
+          7.0,
+          20.0
+        ],
+        "undefined_resamples": 0
+      },
+      "confusion_CONTRADICT_MIXED": {
+        "baseline": 7,
+        "candidate": 0,
+        "baseline_ci": [
+          3.0,
+          12.0
+        ],
+        "candidate_ci": [
+          0.0,
+          0.0
+        ],
+        "difference_ci": [
+          -12.0,
+          -3.0
+        ],
+        "undefined_resamples": 0
+      },
+      "confusion_NOT_ENOUGH_INFO_SUPPORT": {
+        "baseline": 0,
+        "candidate": 0,
+        "baseline_ci": [
+          0.0,
+          0.0
+        ],
+        "candidate_ci": [
+          0.0,
+          0.0
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ],
+        "undefined_resamples": 0
+      },
+      "confusion_NOT_ENOUGH_INFO_CONTRADICT": {
+        "baseline": 1,
+        "candidate": 1,
+        "baseline_ci": [
+          0.0,
+          3.0
+        ],
+        "candidate_ci": [
+          0.0,
+          3.0
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ],
+        "undefined_resamples": 0
+      },
+      "confusion_NOT_ENOUGH_INFO_NOT_ENOUGH_INFO": {
+        "baseline": 39,
+        "candidate": 44,
+        "baseline_ci": [
+          29.0,
+          49.0
+        ],
+        "candidate_ci": [
+          34.0,
+          55.0
+        ],
+        "difference_ci": [
+          1.0,
+          10.0
+        ],
+        "undefined_resamples": 0
+      },
+      "confusion_NOT_ENOUGH_INFO_MIXED": {
+        "baseline": 5,
+        "candidate": 0,
+        "baseline_ci": [
+          1.0,
+          10.0
+        ],
+        "candidate_ci": [
+          0.0,
+          0.0
+        ],
+        "difference_ci": [
+          -10.0,
+          -1.0
+        ],
+        "undefined_resamples": 0
+      }
+    }
+  }
+}

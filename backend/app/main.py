@@ -10,6 +10,7 @@ from redis.asyncio import Redis
 from app.auth import router as auth_router
 from app.config import Settings
 from app.db.mongo import close_mongo, initialize_mongo
+from app.topics import router as topics_router
 
 
 @asynccontextmanager
@@ -23,6 +24,7 @@ async def lifespan(app: FastAPI):
 
 app = FastAPI(lifespan=lifespan)
 app.include_router(auth_router)
+app.include_router(topics_router)
 
 
 async def check_mongo(url: str) -> None:

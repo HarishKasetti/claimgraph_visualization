@@ -1,0 +1,795 @@
+{
+  "note": "Exploratory grid specified after inspecting preliminary results; no model selection.",
+  "split": "tuning",
+  "samples": 2000,
+  "seed": 42,
+  "policies": {
+    "1": {
+      "0.4": {
+        "coverage": {
+          "estimate": 0.049586776859504134,
+          "ci95": [
+            0.01652892561983471,
+            0.09090909090909091
+          ],
+          "undefined_resamples": 0
+        },
+        "mixed_rate": {
+          "estimate": 0.008264462809917356,
+          "ci95": [
+            0.0,
+            0.03305785123966942
+          ],
+          "undefined_resamples": 0
+        },
+        "insufficient_rate": {
+          "estimate": 0.9421487603305785,
+          "ci95": [
+            0.9008264462809917,
+            0.9834710743801653
+          ],
+          "undefined_resamples": 0
+        },
+        "single_source_rate": {
+          "estimate": 0.049586776859504134,
+          "ci95": [
+            0.01652892561983471,
+            0.09090909090909091
+          ],
+          "undefined_resamples": 0
+        },
+        "corroborated_rate": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "undefined_resamples": 0
+        },
+        "precision_support": {
+          "estimate": 0.3333333333333333,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "undefined_resamples": 88
+        },
+        "precision_contradict": {
+          "estimate": 0.3333333333333333,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "undefined_resamples": 88
+        },
+        "precision_not_enough_info": {
+          "estimate": 0.37719298245614036,
+          "ci95": [
+            0.28828447091158954,
+            0.4690265486725664
+          ],
+          "undefined_resamples": 0
+        }
+      },
+      "0.5": {
+        "coverage": {
+          "estimate": 0.049586776859504134,
+          "ci95": [
+            0.01652892561983471,
+            0.09090909090909091
+          ],
+          "undefined_resamples": 0
+        },
+        "mixed_rate": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "undefined_resamples": 0
+        },
+        "insufficient_rate": {
+          "estimate": 0.9504132231404959,
+          "ci95": [
+            0.9090909090909091,
+            0.9834710743801653
+          ],
+          "undefined_resamples": 0
+        },
+        "single_source_rate": {
+          "estimate": 0.04132231404958678,
+          "ci95": [
+            0.008264462809917356,
+            0.0743801652892562
+          ],
+          "undefined_resamples": 0
+        },
+        "corroborated_rate": {
+          "estimate": 0.008264462809917356,
+          "ci95": [
+            0.0,
+            0.03305785123966942
+          ],
+          "undefined_resamples": 0
+        },
+        "precision_support": {
+          "estimate": 0.5,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "undefined_resamples": 33
+        },
+        "precision_contradict": {
+          "estimate": 0.5,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "undefined_resamples": 252
+        },
+        "precision_not_enough_info": {
+          "estimate": 0.3739130434782609,
+          "ci95": [
+            0.28445033567287153,
+            0.46553185271770886
+          ],
+          "undefined_resamples": 0
+        }
+      },
+      "0.6": {
+        "coverage": {
+          "estimate": 0.04132231404958678,
+          "ci95": [
+            0.008264462809917356,
+            0.074586776859503
+          ],
+          "undefined_resamples": 0
+        },
+        "mixed_rate": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "undefined_resamples": 0
+        },
+        "insufficient_rate": {
+          "estimate": 0.9586776859504132,
+          "ci95": [
+            0.9254132231404959,
+            0.9917355371900827
+          ],
+          "undefined_resamples": 0
+        },
+        "single_source_rate": {
+          "estimate": 0.04132231404958678,
+          "ci95": [
+            0.008264462809917356,
+            0.074586776859503
+          ],
+          "undefined_resamples": 0
+        },
+        "corroborated_rate": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "undefined_resamples": 0
+        },
+        "precision_support": {
+          "estimate": 0.6666666666666666,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "undefined_resamples": 111
+        },
+        "precision_contradict": {
+          "estimate": 0.5,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "undefined_resamples": 252
+        },
+        "precision_not_enough_info": {
+          "estimate": 0.3706896551724138,
+          "ci95": [
+            0.28202479338842973,
+            0.460886287625418
+          ],
+          "undefined_resamples": 0
+        }
+      },
+      "0.7": {
+        "coverage": {
+          "estimate": 0.024793388429752067,
+          "ci95": [
+            0.0,
+            0.05785123966942149
+          ],
+          "undefined_resamples": 0
+        },
+        "mixed_rate": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "undefined_resamples": 0
+        },
+        "insufficient_rate": {
+          "estimate": 0.9752066115702479,
+          "ci95": [
+            0.9421487603305785,
+            1.0
+          ],
+          "undefined_resamples": 0
+        },
+        "single_source_rate": {
+          "estimate": 0.024793388429752067,
+          "ci95": [
+            0.0,
+            0.05785123966942149
+          ],
+          "undefined_resamples": 0
+        },
+        "corroborated_rate": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "undefined_resamples": 0
+        },
+        "precision_support": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "undefined_resamples": 735
+        },
+        "precision_contradict": {
+          "estimate": 0.5,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "undefined_resamples": 252
+        },
+        "precision_not_enough_info": {
+          "estimate": 0.3644067796610169,
+          "ci95": [
+            0.2773109243697479,
+            0.452991452991453
+          ],
+          "undefined_resamples": 0
+        }
+      },
+      "0.8": {
+        "coverage": {
+          "estimate": 0.01652892561983471,
+          "ci95": [
+            0.0,
+            0.04132231404958678
+          ],
+          "undefined_resamples": 0
+        },
+        "mixed_rate": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "undefined_resamples": 0
+        },
+        "insufficient_rate": {
+          "estimate": 0.9834710743801653,
+          "ci95": [
+            0.9586776859504132,
+            1.0
+          ],
+          "undefined_resamples": 0
+        },
+        "single_source_rate": {
+          "estimate": 0.01652892561983471,
+          "ci95": [
+            0.0,
+            0.04132231404958678
+          ],
+          "undefined_resamples": 0
+        },
+        "corroborated_rate": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "undefined_resamples": 0
+        },
+        "precision_support": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "undefined_resamples": 735
+        },
+        "precision_contradict": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "undefined_resamples": 753
+        },
+        "precision_not_enough_info": {
+          "estimate": 0.36134453781512604,
+          "ci95": [
+            0.275,
+            0.4491737288135592
+          ],
+          "undefined_resamples": 0
+        }
+      },
+      "0.9": {
+        "coverage": {
+          "estimate": 0.01652892561983471,
+          "ci95": [
+            0.0,
+            0.04132231404958678
+          ],
+          "undefined_resamples": 0
+        },
+        "mixed_rate": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "undefined_resamples": 0
+        },
+        "insufficient_rate": {
+          "estimate": 0.9834710743801653,
+          "ci95": [
+            0.9586776859504132,
+            1.0
+          ],
+          "undefined_resamples": 0
+        },
+        "single_source_rate": {
+          "estimate": 0.01652892561983471,
+          "ci95": [
+            0.0,
+            0.04132231404958678
+          ],
+          "undefined_resamples": 0
+        },
+        "corroborated_rate": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "undefined_resamples": 0
+        },
+        "precision_support": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "undefined_resamples": 735
+        },
+        "precision_contradict": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "undefined_resamples": 753
+        },
+        "precision_not_enough_info": {
+          "estimate": 0.36134453781512604,
+          "ci95": [
+            0.275,
+            0.4491737288135592
+          ],
+          "undefined_resamples": 0
+        }
+      }
+    },
+    "3": {
+      "0.4": {
+        "coverage": {
+          "estimate": 0.03305785123966942,
+          "ci95": [
+            0.008264462809917356,
+            0.06611570247933884
+          ],
+          "undefined_resamples": 0
+        },
+        "mixed_rate": {
+          "estimate": 0.008264462809917356,
+          "ci95": [
+            0.0,
+            0.03305785123966942
+          ],
+          "undefined_resamples": 0
+        },
+        "insufficient_rate": {
+          "estimate": 0.9586776859504132,
+          "ci95": [
+            0.9173553719008265,
+            0.9917355371900827
+          ],
+          "undefined_resamples": 0
+        },
+        "single_source_rate": {
+          "estimate": 0.03305785123966942,
+          "ci95": [
+            0.008264462809917356,
+            0.06611570247933884
+          ],
+          "undefined_resamples": 0
+        },
+        "corroborated_rate": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "undefined_resamples": 0
+        },
+        "precision_support": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "undefined_resamples": 730
+        },
+        "precision_contradict": {
+          "estimate": 0.3333333333333333,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "undefined_resamples": 88
+        },
+        "precision_not_enough_info": {
+          "estimate": 0.3793103448275862,
+          "ci95": [
+            0.29057017543859653,
+            0.47368421052631576
+          ],
+          "undefined_resamples": 0
+        }
+      },
+      "0.5": {
+        "coverage": {
+          "estimate": 0.03305785123966942,
+          "ci95": [
+            0.008264462809917356,
+            0.06611570247933884
+          ],
+          "undefined_resamples": 0
+        },
+        "mixed_rate": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "undefined_resamples": 0
+        },
+        "insufficient_rate": {
+          "estimate": 0.9669421487603306,
+          "ci95": [
+            0.9338842975206612,
+            0.9917355371900827
+          ],
+          "undefined_resamples": 0
+        },
+        "single_source_rate": {
+          "estimate": 0.024793388429752067,
+          "ci95": [
+            0.0,
+            0.05785123966942149
+          ],
+          "undefined_resamples": 0
+        },
+        "corroborated_rate": {
+          "estimate": 0.008264462809917356,
+          "ci95": [
+            0.0,
+            0.03305785123966942
+          ],
+          "undefined_resamples": 0
+        },
+        "precision_support": {
+          "estimate": 0.5,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "undefined_resamples": 267
+        },
+        "precision_contradict": {
+          "estimate": 0.5,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "undefined_resamples": 252
+        },
+        "precision_not_enough_info": {
+          "estimate": 0.37606837606837606,
+          "ci95": [
+            0.2857142857142857,
+            0.4661016949152542
+          ],
+          "undefined_resamples": 0
+        }
+      },
+      "0.6": {
+        "coverage": {
+          "estimate": 0.024793388429752067,
+          "ci95": [
+            0.0,
+            0.05785123966942149
+          ],
+          "undefined_resamples": 0
+        },
+        "mixed_rate": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "undefined_resamples": 0
+        },
+        "insufficient_rate": {
+          "estimate": 0.9752066115702479,
+          "ci95": [
+            0.9421487603305785,
+            1.0
+          ],
+          "undefined_resamples": 0
+        },
+        "single_source_rate": {
+          "estimate": 0.024793388429752067,
+          "ci95": [
+            0.0,
+            0.05785123966942149
+          ],
+          "undefined_resamples": 0
+        },
+        "corroborated_rate": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "undefined_resamples": 0
+        },
+        "precision_support": {
+          "estimate": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "undefined_resamples": 734
+        },
+        "precision_contradict": {
+          "estimate": 0.5,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "undefined_resamples": 252
+        },
+        "precision_not_enough_info": {
+          "estimate": 0.3728813559322034,
+          "ci95": [
+            0.2833333333333333,
+            0.46218487394957986
+          ],
+          "undefined_resamples": 0
+        }
+      },
+      "0.7": {
+        "coverage": {
+          "estimate": 0.01652892561983471,
+          "ci95": [
+            0.0,
+            0.04132231404958678
+          ],
+          "undefined_resamples": 0
+        },
+        "mixed_rate": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "undefined_resamples": 0
+        },
+        "insufficient_rate": {
+          "estimate": 0.9834710743801653,
+          "ci95": [
+            0.9586776859504132,
+            1.0
+          ],
+          "undefined_resamples": 0
+        },
+        "single_source_rate": {
+          "estimate": 0.01652892561983471,
+          "ci95": [
+            0.0,
+            0.04132231404958678
+          ],
+          "undefined_resamples": 0
+        },
+        "corroborated_rate": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "undefined_resamples": 0
+        },
+        "precision_support": {
+          "estimate": null,
+          "ci95": null,
+          "undefined_resamples": 2000
+        },
+        "precision_contradict": {
+          "estimate": 0.5,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "undefined_resamples": 252
+        },
+        "precision_not_enough_info": {
+          "estimate": 0.3697478991596639,
+          "ci95": [
+            0.2833333333333333,
+            0.46153846153846156
+          ],
+          "undefined_resamples": 0
+        }
+      },
+      "0.8": {
+        "coverage": {
+          "estimate": 0.008264462809917356,
+          "ci95": [
+            0.0,
+            0.024793388429752067
+          ],
+          "undefined_resamples": 0
+        },
+        "mixed_rate": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "undefined_resamples": 0
+        },
+        "insufficient_rate": {
+          "estimate": 0.9917355371900827,
+          "ci95": [
+            0.9752066115702479,
+            1.0
+          ],
+          "undefined_resamples": 0
+        },
+        "single_source_rate": {
+          "estimate": 0.008264462809917356,
+          "ci95": [
+            0.0,
+            0.024793388429752067
+          ],
+          "undefined_resamples": 0
+        },
+        "corroborated_rate": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "undefined_resamples": 0
+        },
+        "precision_support": {
+          "estimate": null,
+          "ci95": null,
+          "undefined_resamples": 2000
+        },
+        "precision_contradict": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "undefined_resamples": 753
+        },
+        "precision_not_enough_info": {
+          "estimate": 0.36666666666666664,
+          "ci95": [
+            0.2809917355371901,
+            0.4576447740112993
+          ],
+          "undefined_resamples": 0
+        }
+      },
+      "0.9": {
+        "coverage": {
+          "estimate": 0.008264462809917356,
+          "ci95": [
+            0.0,
+            0.024793388429752067
+          ],
+          "undefined_resamples": 0
+        },
+        "mixed_rate": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "undefined_resamples": 0
+        },
+        "insufficient_rate": {
+          "estimate": 0.9917355371900827,
+          "ci95": [
+            0.9752066115702479,
+            1.0
+          ],
+          "undefined_resamples": 0
+        },
+        "single_source_rate": {
+          "estimate": 0.008264462809917356,
+          "ci95": [
+            0.0,
+            0.024793388429752067
+          ],
+          "undefined_resamples": 0
+        },
+        "corroborated_rate": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "undefined_resamples": 0
+        },
+        "precision_support": {
+          "estimate": null,
+          "ci95": null,
+          "undefined_resamples": 2000
+        },
+        "precision_contradict": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "undefined_resamples": 753
+        },
+        "precision_not_enough_info": {
+          "estimate": 0.36666666666666664,
+          "ci95": [
+            0.2809917355371901,
+            0.4576447740112993
+          ],
+          "undefined_resamples": 0
+        }
+      }
+    }
+  }
+}
